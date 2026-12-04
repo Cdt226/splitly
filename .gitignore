@@ -29,7 +29,7 @@ dist-ssr
 # Local / personal files (never commit)
 .claude/settings.local.json
 .omc/
-#sauvegarde/
+\#sauvegarde/
 .env
 .env.*
 !.env.example
