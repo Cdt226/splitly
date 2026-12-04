@@ -25,3 +25,14 @@ dist-ssr
 
 .vercel
 .env*.local
+
+# Local / personal files (never commit)
+.claude/settings.local.json
+.omc/
+#sauvegarde/
+.env
+.env.*
+!.env.example
+
+# Old backups
+App_stable.jsx
